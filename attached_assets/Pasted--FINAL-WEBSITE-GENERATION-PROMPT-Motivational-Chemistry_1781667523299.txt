@@ -1,0 +1,841 @@
+# FINAL WEBSITE GENERATION PROMPT
+## Motivational Chemistry Classes — Avinash Sir | Bhagalpur, Bihar
+
+---
+
+> **How to use this prompt:** Copy everything below the horizontal rule and paste it into any website-building AI (Framer AI, Wix ADI, 10Web, Durable, Hostinger AI, or a custom HTML/React generator). The prompt is self-contained and ready to use.
+
+---
+
+---
+
+# WEBSITE GENERATION PROMPT — READY TO USE
+
+## BUSINESS OVERVIEW
+
+**Business Name:** Motivational Chemistry Classes  
+**Hindi Name:** मोटिवेशनल केमिस्ट्री क्लासेज  
+**Faculty & Founder:** Avinash Sir  
+**Category:** Premium Chemistry Coaching Institute  
+**Location:** RB Surya Prasad Rd, Katahalbari, Khanjarpur, Bhagalpur, Bihar 812001  
+**Phone:** 083407 02727  
+**Email:** motivationalchemistryclasses@gmail.com  
+**Rating:** 4.9 ⭐ (216 reviews)  
+**Google Maps Plus Code:** 7X5V+G3 Bhagalpur, Bihar  
+**Operating Hours:** Open daily, closes 9 PM  
+**Social Proof Highlights:** Best Chemistry Teacher in the Area | Students call him "Rasgullo" with love | Known for humble, approachable teaching style  
+
+---
+
+## DESIGN SYSTEM
+
+### Brand Identity
+- **Positioning:** Premium educational brand — warm, human, deeply trustworthy
+- **Feel:** Like a top-ranked Delhi/Mumbai coaching brand — but deeply rooted in Bhagalpur's heart
+- **NOT:** Generic, cluttered, loud, or template-looking
+
+### Color Palette (Minimal — 4 colors only)
+| Role | Color | Hex |
+|------|-------|-----|
+| Primary Deep | Midnight Indigo | `#1A1A2E` |
+| Accent/CTA | Vivid Saffron | `#F5A623` |
+| Light Background | Warm Ivory | `#FAF8F4` |
+| Text Body | Charcoal | `#2D2D2D` |
+| Soft Surface | Pale Cream | `#F0EDE6` |
+
+> Accent saffron evokes chemistry (fire, energy, India's educational ambition). Midnight indigo = depth, intellect, focus. Ivory = warmth, trust.
+
+### Typography
+| Role | Font | Style |
+|------|------|-------|
+| Display / Headings | `Playfair Display` | Bold, serif — authority and elegance |
+| Body / UI | `Inter` | Regular/Medium — clean and modern |
+| Accent Callouts | `Poppins` | SemiBold — CTAs, badges, tags |
+
+Load from Google Fonts: `Playfair Display:wght@700,800 | Inter:wght@300,400,500,600 | Poppins:wght@500,600`
+
+### Design Language
+- **Glassmorphism cards:** `background: rgba(255,255,255,0.08); backdrop-filter: blur(16px); border: 1px solid rgba(255,255,255,0.15); border-radius: 20px;`
+- **Shadows:** `box-shadow: 0 8px 32px rgba(26,26,46,0.12);`
+- **Border radius:** 12px (cards), 8px (buttons), 24px (pill badges)
+- **Section spacing:** 120px vertical padding between major sections
+- **Scroll animations:** `IntersectionObserver` fade-up on all cards and sections
+- **Hover transitions:** `transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);`
+- **CTA buttons:** Saffron fill + deep shadow + subtle scale on hover (`transform: translateY(-2px)`)
+
+---
+
+## PAGE 1: HOME PAGE
+
+### Section 1.1 — Sticky Navigation Bar
+```
+Logo: [Beaker icon + "Motivational Chemistry Classes"] left-aligned
+Nav Links: Home | Courses | About Us | Visit Us
+CTA Button (right): "Enroll Now" — filled saffron button
+Mobile: Hamburger menu with smooth slide-down drawer
+Position: Fixed top, z-index 1000
+Background on scroll: Add frosted glass (backdrop-filter: blur + subtle border)
+```
+
+---
+
+### Section 1.2 — Hero Section (Full-Viewport)
+
+**Layout:** Split — left text, right animated visual (floating chemistry molecule SVG or 3D beaker illustration)
+
+**Background:** Deep midnight indigo (`#1A1A2E`) with subtle animated particle dots (use tsParticles.js or CSS keyframes — small white/saffron dots drifting slowly)
+
+**Content:**
+```
+[Small pill badge — saffron]: ⭐ 4.9 Rating · 216+ Happy Students
+
+[H1 Headline — Playfair Display, 72px, white]:
+"Bihar's Most Loved
+Chemistry Teacher"
+
+[Subheading — Inter 20px, light gray]:
+Where molecules meet motivation. Avinash Sir's unique teaching 
+transforms complex chemistry into clarity — and students into toppers.
+
+[Location tag — small, muted]:
+📍 Khanjarpur, Bhagalpur, Bihar
+
+[Two CTA buttons — side by side]:
+Primary: "Enroll Now →"  [Saffron fill, white text, rounded]
+Secondary: "Contact Us"   [Transparent, white border, white text]
+```
+
+**Right side:** Animated floating SVG — hexagonal chemistry structure or a stylized beaker with saffron glow. Use CSS `@keyframes float` for gentle up-down movement.
+
+**Bottom of hero:** Three quick stats bar (dark glass strip):
+```
+| 216+ Students Taught | 4.9 Google Rating | Bhagalpur's #1 Chemistry Faculty |
+```
+
+---
+
+### Section 1.3 — Why Choose Us
+
+**Background:** Warm Ivory `#FAF8F4`  
+**Heading:** "Why Students Choose Avinash Sir" (centered, Playfair Display)  
+**Subheading:** "More than a coaching class — a place where students feel seen, understood, and inspired."
+
+**Grid:** 3 columns × 2 rows (6 cards total), glassmorphism cards on ivory
+
+| Icon | Title | Description |
+|------|-------|-------------|
+| 🧪 | Conceptual Clarity | No rote learning here. Every concept is broken down to its core until it clicks. |
+| 💬 | Personal Attention | Small batch sizes ensure every student gets direct guidance from Avinash Sir. |
+| ❤️ | Warm & Supportive Environment | Students aren't just roll numbers — they're family. Ask any "Rasgullo." |
+| 📈 | Proven Results | A 4.9-star rating backed by 216 real student reviews speaks louder than any claim. |
+| 🕘 | Flexible Timings | Batches designed around school schedules. Evening slots available till 9 PM. |
+| 📍 | Conveniently Located | Centrally located in Khanjarpur, Bhagalpur — easy to reach from all directions. |
+
+**Card style:** White card, saffron icon container (rounded square), hover lift effect
+
+---
+
+### Section 1.4 — Featured Courses
+
+**Background:** `#1A1A2E` (dark section, alternating from light)  
+**Heading:** "Programs Designed to Make You a Topper" (white, centered)
+
+**Display:** Horizontal scroll on mobile, 3-column grid on desktop
+
+**Course Cards (dark glass style):**
+
+| Course | Tag | Short Description |
+|--------|-----|-------------------|
+| Class 11 Chemistry | 🏫 Academic | Complete NCERT + board exam preparation with concept-first approach |
+| Class 12 Chemistry | 🏫 Academic | Board + JEE/NEET foundation, chapter-wise tests, full syllabus coverage |
+| JEE Foundation Chemistry | 🎯 Competitive | IIT-JEE oriented deep-dive with problem-solving sessions |
+| NEET Chemistry | 🩺 Medical | Biology-linked chemistry for NEET aspirants — organic, inorganic, physical |
+| Dropper Batch | 🔁 Repeater | Intensive 1-year program for students retaking board/competitive exams |
+| Foundation Batch (9–10) | 🌱 Foundation | Building strong chemistry base for Class 9 and 10 students |
+
+**Each card includes:**
+- Course name (Poppins SemiBold, white)
+- Tag badge (saffron pill)
+- 2-line description (Inter, gray)
+- Duration placeholder: "Contact for batch details"
+- CTA: "Apply Now →" (saffron text button)
+
+**Bottom:** "View All Courses →" button linking to Courses page
+
+---
+
+### Section 1.5 — Student Success Highlights
+
+**Background:** Saffron gradient strip (`#F5A623` → `#E8951A`)  
+**Layout:** Full-width with centered stats
+
+```
+[4 large animated counters — white text, Playfair Display]
+
+216+          4.9★           5+              100%
+Students    Google Rating   Years Teaching   Dedication
+```
+
+**Below counters:** One powerful quote in italic Playfair:
+> *"Best chemistry teacher in this area — not just by rating, but by heart."*
+
+---
+
+### Section 1.6 — Testimonials
+
+**Background:** Warm Ivory  
+**Heading:** "What Our Students Say" (centered)  
+**Subheading:** "Real words from real students — because results speak for themselves."
+
+**Layout:** 3-column card grid (swipeable carousel on mobile)
+
+**Testimonial Cards:**
+
+---
+**Card 1 — Prince Raj**
+⭐⭐⭐⭐⭐
+*"So humble a teacher — I've never met anyone like him. The way he calls us 'Rasgullo' is so sweet. I feel truly grateful to have a teacher like him. Thanks, Sir!"*
+— Prince Raj, Student
+
+---
+**Card 2 — Satyam Yadav**
+⭐⭐⭐⭐⭐
+*"Best teacher in the world 🌍 — mere pyare guruji. Words aren't enough."*
+— Satyam Yadav, Student
+
+---
+**Card 3 — Deepa Kumari**
+⭐⭐⭐⭐⭐
+*"Excellent explanation and best teaching style. 💯/💯 — In Bhagalpur, Avinash Sir is simply the best."*
+— Deepa Kumari, Student
+
+---
+
+**Card style:** White background, subtle shadow, student avatar initials circle (saffron), star rating in saffron, quote in italic Inter, student name bold
+
+**Bottom:** "Read all 216 Reviews →" linking to Google Reviews (opens new tab)
+
+---
+
+### Section 1.7 — Faculty Highlights
+
+**Background:** `#1A1A2E`  
+**Layout:** Centered single faculty card (since it's a founder-led institute)
+
+```
+[Profile section — large circular photo placeholder or illustrated avatar]
+
+Avinash Sir
+Head Faculty & Founder, Motivational Chemistry Classes
+
+[Saffron horizontal rule]
+
+"My goal is simple: make every student love chemistry the way I do."
+— Avinash Sir
+
+[3 badges below]:
+[Chemistry Expert] [Mentor & Guide] [Bhagalpur's Favorite]
+
+[Short bio — 3 lines]:
+With years of dedicated teaching in Bhagalpur, Avinash Sir has built 
+more than a coaching center — he's built a community. Known for his 
+humble nature, conceptual depth, and genuine care for every student.
+```
+
+---
+
+### Section 1.8 — Frequently Asked Questions
+
+**Background:** Warm Ivory  
+**Heading:** "Got Questions? We Have Answers." (centered)  
+**Layout:** Accordion FAQ — smooth expand/collapse animation
+
+**FAQs:**
+
+1. **What subjects does Avinash Sir teach?**  
+   Avinash Sir specializes in Chemistry for Classes 9–12, along with JEE and NEET preparation.
+
+2. **What are the class timings?**  
+   Classes run daily and close at 9 PM. Contact us for batch-specific schedules.
+
+3. **Where is the coaching center located?**  
+   We are located at RB Surya Prasad Rd, Katahalbari, Khanjarpur, Bhagalpur, Bihar 812001.
+
+4. **How do I enroll?**  
+   Call us at 083407 02727 or email motivationalchemistryclasses@gmail.com. You can also walk in directly.
+
+5. **Is there a demo class available?**  
+   Yes! Contact us to schedule a free consultation and experience Avinash Sir's teaching style first-hand.
+
+6. **What makes this coaching different from others?**  
+   Personalized attention, conceptual teaching (no rote learning), a warm and motivating environment — and a 4.9-star rating backed by 216 genuine student reviews.
+
+7. **Are batches available for dropper students?**  
+   Yes, we have a dedicated dropper batch for students retaking board and competitive exams.
+
+---
+
+### Section 1.9 — Instagram Feed Section
+
+**Background:** White  
+**Heading:** "Follow Our Journey on Instagram" (centered)  
+**Subheading:** "Stay updated with class highlights, student wins, and chemistry tips."
+
+**Layout:** 3×2 grid of Instagram post thumbnails (use Instagram embed or oEmbed API)  
+**Instagram Handle:** Display as `@motivationalchemistryclasses` (link to profile)  
+**CTA Button:** "Follow on Instagram →" (saffron outlined button)
+
+> **Developer Note:** Use Instagram Basic Display API or embed the profile via Elfsight / Behold.so widget for live feed. Alternatively, display 6 static placeholder image tiles with a "View on Instagram" overlay on hover.
+
+---
+
+### Section 1.10 — Contact CTA Section
+
+**Background:** Saffron-to-indigo diagonal gradient  
+**Layout:** Centered, full-width
+
+```
+[H2 — Playfair, white, 52px]:
+"Ready to Master Chemistry?"
+
+[Subtext — Inter, white, 18px]:
+Take the first step. Join hundreds of students who've transformed 
+their understanding of chemistry under Avinash Sir's guidance.
+
+[Two CTA buttons]:
+"Enroll Now →"   [White fill, indigo text]
+"Call Us Now"     [Transparent, white border]
+
+[Contact details below — small, white]:
+📞 083407 02727    ✉️ motivationalchemistryclasses@gmail.com    📍 Khanjarpur, Bhagalpur
+```
+
+---
+
+## PAGE 2: COURSES PAGE
+
+**URL:** `/courses`  
+**Page Title:** "All Courses — Motivational Chemistry Classes"  
+
+**Hero Banner (compact):**
+```
+Background: Midnight Indigo
+H1: "Courses Built to Make You Excel"
+Subtext: "From board exams to IIT-JEE and NEET — find your path here."
+```
+
+**Filter Tabs (horizontal scrollable on mobile):**
+```
+[All] [Academic — 11 & 12] [Competitive Exam] [Foundation] [Dropper Batch]
+```
+
+**Active tab style:** Saffron fill, white text. Inactive: transparent, dark text.
+
+---
+
+**Course Cards Grid (2-column desktop, 1-column mobile):**
+
+Each card contains:
+- **Course badge** (category pill — colored by category)
+- **Course name** (Playfair Display, H3)
+- **Short description** (2–3 lines, Inter)
+- **Key features** (3 bullet points with ✓ checkmarks in saffron)
+- **Duration:** "Contact for schedule" OR specific if known
+- **CTA Button:** "Apply Now →" (saffron filled)
+
+---
+
+### Course 1: Class 11 Chemistry
+**Badge:** Academic (Blue pill)  
+**Description:** A complete and conceptual journey through Class 11 chemistry — from the basics of atomic structure to organic chemistry fundamentals. Designed to build a strong foundation for board exams and beyond.  
+**Key Features:**
+- ✓ NCERT chapter-by-chapter coverage
+- ✓ Regular class tests and doubt-clearing sessions
+- ✓ Board exam-oriented notes provided
+
+---
+
+### Course 2: Class 12 Chemistry
+**Badge:** Academic (Blue pill)  
+**Description:** Master Class 12 chemistry with board exam precision and competitive exam depth. Covers all NCERT topics plus advanced problem-solving for JEE/NEET foundations.  
+**Key Features:**
+- ✓ Full syllabus coverage with revision cycles
+- ✓ Previous year question practice
+- ✓ Individual progress tracking
+
+---
+
+### Course 3: JEE Foundation Chemistry
+**Badge:** Competitive Exam (Purple pill)  
+**Description:** Intensive chemistry preparation for IIT-JEE aspirants. Focuses on conceptual depth, numerical problem-solving, and IIT-pattern question practice.  
+**Key Features:**
+- ✓ IIT-JEE pattern problems and mock tests
+- ✓ Physical, Organic & Inorganic chemistry covered
+- ✓ Small batch size for focused learning
+
+---
+
+### Course 4: NEET Chemistry Preparation
+**Badge:** Competitive Exam (Green pill)  
+**Description:** Targeted chemistry coaching for NEET aspirants. Covers all three chemistry branches with a focus on NEET-style MCQs and biological applications.  
+**Key Features:**
+- ✓ NEET-aligned MCQ practice sessions
+- ✓ Organic chemistry shortcuts and mnemonics
+- ✓ Regular revision and test series
+
+---
+
+### Course 5: Dropper Batch — Intensive Repeater Program
+**Badge:** Dropper (Saffron pill)  
+**Description:** A focused one-year program for students retaking board or competitive exams. Designed for maximum improvement with structured revision and personalized coaching.  
+**Key Features:**
+- ✓ Personalized weak area identification
+- ✓ Intensive mock test schedule
+- ✓ Motivational mentorship throughout the year
+
+---
+
+### Course 6: Foundation Program — Class 9 & 10
+**Badge:** Foundation (Teal pill)  
+**Description:** Build an unshakeable chemistry foundation in Class 9 and 10. Early preparation gives students a significant edge in Class 11–12 and competitive exams.  
+**Key Features:**
+- ✓ Concept-first approach — no rote learning
+- ✓ Age-appropriate difficulty progression
+- ✓ Prepares students for Class 11 transition
+
+---
+
+**Bottom of Courses Page:**
+```
+[CTA Banner — indigo background]:
+"Not sure which course is right for you?"
+"Book a Free Consultation with Avinash Sir"
+[Button: "Talk to Us →"]
+```
+
+---
+
+## PAGE 3: ABOUT US PAGE
+
+**URL:** `/about`  
+**Page Title:** "About Us — Motivational Chemistry Classes, Bhagalpur"
+
+---
+
+### Section 3.1 — Our Story (Hero)
+**Background:** Midnight Indigo  
+**Layout:** Centered text + abstract chemistry illustration
+
+```
+[Pill badge]: Est. in Bhagalpur, Bihar
+
+[H1 — Playfair, white]:
+"Born from a Passion for
+Teaching Chemistry"
+
+[Body text — Inter, light gray]:
+Motivational Chemistry Classes wasn't built on marketing budgets or fancy 
+infrastructure. It was built on one teacher's unrelenting love for chemistry 
+and for his students. Avinash Sir started with a simple belief: every student 
+can understand chemistry — they just need the right teacher.
+
+Today, with a 4.9-star rating and 216+ students who've walked through these 
+doors, that belief has proven itself over and over again.
+```
+
+---
+
+### Section 3.2 — Mission & Vision
+
+**Layout:** Two-column cards on white background
+
+**Mission Card (left):**
+```
+🎯 Our Mission
+To make chemistry accessible, understandable, and genuinely enjoyable 
+for every student in Bhagalpur — from Class 9 to competitive exams — 
+through conceptual teaching, personal attention, and a warm, supportive 
+learning environment.
+```
+
+**Vision Card (right):**
+```
+🔭 Our Vision
+To become the most trusted chemistry coaching destination in Bihar — 
+not just by numbers, but by the depth of understanding and confidence 
+we instill in every student who learns with us.
+```
+
+---
+
+### Section 3.3 — Teaching Methodology
+
+**Background:** Warm Ivory  
+**Heading:** "How We Teach" (centered)  
+**Subheading:** "A method built on clarity, not cramming."
+
+**4 steps — horizontal flow (numbered with saffron circles):**
+
+```
+① Concept First
+Every topic starts with the "why" before the "what." Students 
+understand the science before memorizing the formula.
+
+② Visual & Relatable Examples
+Abstract chemistry concepts are explained using real-life analogies 
+that stick in students' minds long after the class ends.
+
+③ Practice & Problem Solving
+After every concept, students solve problems — graded by difficulty — 
+to build speed, accuracy, and confidence.
+
+④ Regular Revision & Testing
+Weekly tests, doubt-clearing sessions, and structured revision 
+ensure no concept is ever left behind.
+```
+
+---
+
+### Section 3.4 — Faculty — Avinash Sir
+
+**Background:** `#1A1A2E`  
+**Layout:** Centered profile card
+
+```
+[Large circular avatar — illustrated or photo placeholder]
+
+Avinash Sir
+Founder & Head Chemistry Faculty
+Motivational Chemistry Classes, Bhagalpur
+
+[Saffron divider line]
+
+[Bio paragraph — Inter, white]:
+With years of experience teaching chemistry in Bhagalpur, Avinash Sir 
+has earned a reputation not just for his teaching skills — but for his 
+character. Students describe him as humble, patient, and genuinely caring. 
+His nickname for students, "Rasgullo," reflects the warmth that defines 
+every class he teaches.
+
+His teaching philosophy is simple: when a student truly understands 
+chemistry, they don't just pass — they excel.
+
+[Credential badges — saffron pills]:
+[Chemistry Specialist] [Board Exam Expert] [JEE & NEET Mentor] [Bihar's Top Rated]
+```
+
+---
+
+### Section 3.5 — Achievements & Results
+
+**Background:** Saffron gradient  
+**Layout:** 4 animated stat counters (white text)
+
+```
+216+            4.9 ★           5+             100%
+Students     Google Rating   Years Active    Heart in Teaching
+```
+
+**Below:** Scrolling ticker of student review snippets (marquee-style):
+> *"Best teacher in the world"* &nbsp;&nbsp; | &nbsp;&nbsp; *"Best chemistry teacher in this area"* &nbsp;&nbsp; | &nbsp;&nbsp; *"Excellent teaching style"* &nbsp;&nbsp; | &nbsp;&nbsp; *"Humble and truly caring"*
+
+---
+
+### Section 3.6 — Student-Centric Approach
+
+**Background:** White  
+**Heading:** "Students Are Our Priority — Always"
+
+**3 philosophy cards (horizontal):**
+
+```
+Card 1: Every Student Matters
+No student is left behind. Avinash Sir personally ensures 
+that every query is answered, every doubt is cleared.
+
+Card 2: A Family Atmosphere
+Students aren't just enrollees — they're family. The "Rasgullo" 
+culture makes every student feel welcomed and valued.
+
+Card 3: Results With Relationships
+We celebrate our students' results. But we're equally proud 
+of the confidence and love for chemistry they leave with.
+```
+
+---
+
+## PAGE 4: VISIT US PAGE
+
+**URL:** `/visit`  
+**Page Title:** "Visit Us — Motivational Chemistry Classes, Bhagalpur"
+
+---
+
+### Section 4.1 — Hero Banner (Compact)
+```
+Background: Midnight Indigo
+H1: "Come See Us"
+Subtext: "We'd love to meet you and show you why Bhagalpur's students trust us."
+```
+
+---
+
+### Section 4.2 — Contact Details
+
+**Layout:** 2-column (details left, Google Map right)
+
+**Left Column — Contact Information:**
+```
+📍 Address:
+RB Surya Prasad Rd, Katahalbari, 
+Khanjarpur, Bhagalpur, Bihar 812001
+
+📞 Phone:
+083407 02727
+(Tap to call on mobile)
+
+✉️ Email:
+motivationalchemistryclasses@gmail.com
+(Tap to compose on mobile)
+
+🕘 Opening Hours:
+Monday – Sunday: Open Daily
+Closes at 9:00 PM
+
+📌 Google Maps Code: 7X5V+G3 Bhagalpur, Bihar
+```
+
+**Right Column — Google Maps Embed:**
+```html
+<iframe
+  src="https://maps.google.com/maps?q=RB+Surya+Prasad+Rd,+Katahalbari,+Khanjarpur,+Bhagalpur,+Bihar+812001&output=embed"
+  width="100%" height="400"
+  style="border:0; border-radius:16px;"
+  allowfullscreen loading="lazy">
+</iframe>
+```
+**Below map:** "Get Directions →" button (opens Google Maps in new tab)
+
+---
+
+### Section 4.3 — Inquiry Form
+
+**Background:** Warm Ivory  
+**Heading:** "Send Us a Message"
+
+**Form fields:**
+```
+Full Name *          [Text input]
+Phone Number *       [Tel input]
+Email Address        [Email input]
+Class / Grade *      [Dropdown: Class 9 / 10 / 11 / 12 / Dropper / Other]
+Course of Interest * [Dropdown: Academic / JEE / NEET / Foundation / Other]
+Your Message         [Textarea — 4 rows]
+
+[Submit Button]: "Send Message →"  [Saffron CTA]
+```
+
+**Below form:**
+```
+[Small text]: Or call us directly at 083407 02727 — we're happy to chat!
+```
+
+---
+
+### Section 4.4 — Instagram Section
+
+**Background:** White  
+**Heading:** "Stay Connected on Instagram"
+
+**Layout:** Instagram feed widget (same as Home Page section 1.9)  
+**CTA:** "Follow @motivationalchemistryclasses →"
+
+---
+
+### Section 4.5 — Book a Free Consultation CTA
+
+**Background:** Midnight Indigo with saffron accents  
+**Layout:** Centered, full width
+
+```
+[H2 — Playfair, white]:
+"Still Thinking? Let's Talk."
+
+[Subtext — Inter, light gray]:
+Book a free consultation with Avinash Sir and experience 
+the difference that the right teacher makes.
+
+[Big CTA Button — saffron fill]:
+"Book a Free Consultation →"
+
+[Below button — phone + email small text in white]
+```
+
+---
+
+## GLOBAL COMPONENTS
+
+### Footer
+
+**Background:** `#1A1A2E` (dark)  
+**Layout:** 4-column grid
+
+```
+Column 1 — Brand:
+[Logo: Beaker + Name]
+"Bihar's most loved Chemistry coaching, 
+built on passion and proven by results."
+
+[Social Icons: Instagram | WhatsApp | Google Maps]
+
+Column 2 — Quick Links:
+Home
+Courses
+About Us
+Visit Us
+
+Column 3 — Courses:
+Class 11 Chemistry
+Class 12 Chemistry
+JEE Foundation
+NEET Chemistry
+Dropper Batch
+Foundation (9–10)
+
+Column 4 — Contact:
+📍 Khanjarpur, Bhagalpur, Bihar 812001
+📞 083407 02727
+✉️ motivationalchemistryclasses@gmail.com
+🕘 Open Daily · Closes 9 PM
+```
+
+**Bottom bar:**
+```
+© 2025 Motivational Chemistry Classes. All rights reserved. | Designed with ❤️ in Bhagalpur
+```
+
+---
+
+### WhatsApp Floating Button
+
+```
+Position: Fixed, bottom-right (bottom: 24px, right: 24px)
+Icon: WhatsApp logo (white on green circle, 56px diameter)
+Link: https://wa.me/918340702727
+Tooltip on hover: "Chat with us on WhatsApp"
+Animation: Gentle pulse animation (CSS keyframes) to attract attention
+z-index: 9999
+```
+
+---
+
+### Scroll-to-Top Button
+
+```
+Position: Fixed, bottom-right (bottom: 90px, right: 24px) — stacked above WhatsApp
+Icon: ↑ Arrow (white on indigo circle, 44px)
+Appears: Only after user scrolls 400px down
+Animation: Smooth fade-in/out
+z-index: 9998
+```
+
+---
+
+## TECHNICAL & SEO REQUIREMENTS
+
+### SEO Meta Tags (All Pages)
+```html
+<!-- Home Page -->
+<title>Motivational Chemistry Classes | Best Chemistry Coaching in Bhagalpur | Avinash Sir</title>
+<meta name="description" content="Join Bhagalpur's top-rated chemistry coaching. Avinash Sir offers expert coaching for Class 11, 12, JEE, NEET and more. 4.9★ rating · 216+ students. Khanjarpur, Bhagalpur.">
+<meta name="keywords" content="chemistry coaching bhagalpur, avinash sir chemistry, best coaching bhagalpur, jee chemistry bhagalpur, neet chemistry bhagalpur, class 11 12 chemistry bihar">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Motivational Chemistry Classes — Bhagalpur's Most Loved Chemistry Coaching">
+<meta property="og:description" content="4.9★ rated coaching by Avinash Sir. Expert Chemistry classes for Class 9–12, JEE & NEET in Khanjarpur, Bhagalpur, Bihar.">
+<meta property="og:type" content="website">
+```
+
+### Performance Requirements
+- Lazy load all images below the fold
+- Use WebP format for all images
+- Minify CSS and JS
+- Google Fonts loaded with `display=swap`
+- Core Web Vitals target: LCP < 2.5s, CLS < 0.1
+
+### Animations Implementation
+```css
+/* Scroll reveal — apply to all cards and section headings */
+.reveal {
+  opacity: 0;
+  transform: translateY(32px);
+  transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hero float animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+/* CTA button hover */
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(245, 166, 35, 0.35);
+}
+
+/* Counter animation */
+.counter { animation: countUp 2s ease-out forwards; }
+```
+
+```javascript
+// IntersectionObserver for scroll reveals
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) entry.target.classList.add('visible');
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+```
+
+### Mobile-First Breakpoints
+```css
+/* Base styles: Mobile (< 640px) */
+/* Tablet: @media (min-width: 640px) */
+/* Desktop: @media (min-width: 1024px) */
+/* Wide: @media (min-width: 1280px) */
+```
+
+### Accessibility
+- All images: descriptive `alt` attributes
+- Focus-visible styles on all interactive elements
+- ARIA labels on icon-only buttons
+- Color contrast ratio: minimum 4.5:1 for body text
+- Skip-to-content link at top of page
+
+---
+
+## COPYWRITING TONE GUIDE
+
+Apply this voice throughout all written content:
+
+- **Warm but authoritative** — like a trusted mentor speaking to a parent or student
+- **Specific, not vague** — use real numbers (4.9 stars, 216 reviews) not "many students"
+- **Hindi-English comfort** — occasional bilingual warmth is acceptable and authentic to Bhagalpur's culture
+- **Benefit-first** — lead with what the student gains, not what the institute offers
+- **No fluff** — cut adjectives that don't add meaning. "Best" needs proof. Provide the proof.
+
+**Example transformations:**
+- ❌ "We provide excellent education" → ✅ "216 students and a 4.9-star rating say we do something right."
+- ❌ "Join us today" → ✅ "Take the first step toward topping your chemistry exam."
+- ❌ "Experienced faculty" → ✅ "Avinash Sir — years of teaching, hundreds of students, one unwavering standard."
+
+---
+
+*End of Website Generation Prompt — Motivational Chemistry Classes, Bhagalpur*
+*Generated for use with AI website builders, custom dev teams, or agency briefing.*
