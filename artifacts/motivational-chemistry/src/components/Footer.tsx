@@ -24,7 +24,7 @@ export function Footer() {
               Bihar's most loved chemistry coaching institute, helping students master chemistry with clarity and confidence.
             </p>
             <div className="flex items-center gap-4">
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-saffron hover:text-white transition-colors text-white/70">
+              <a href="https://www.instagram.com/avinashkr1313" target="_blank" rel="noopener noreferrer" aria-label="Follow on Instagram" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-saffron hover:text-white transition-colors text-white/70">
                 <SiInstagram className="w-5 h-5" />
               </a>
               <a href="https://wa.me/918340702727" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-saffron hover:text-white transition-colors text-white/70">
