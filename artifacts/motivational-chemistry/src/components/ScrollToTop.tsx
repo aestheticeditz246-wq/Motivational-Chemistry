@@ -24,7 +24,7 @@ export function ScrollToTop() {
     <button
       onClick={scrollToTop}
       className={cn(
-        "fixed bottom-[90px] right-6 z-[9998] w-12 h-12 bg-midnight text-white rounded-full flex items-center justify-center shadow-lg border border-white/10 hover:bg-saffron transition-all duration-300",
+        "fixed bottom-[160px] right-6 z-[9998] w-12 h-12 bg-midnight text-white rounded-full flex items-center justify-center shadow-lg border border-white/10 hover:bg-saffron transition-all duration-300",
         isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10 pointer-events-none"
       )}
       aria-label="Scroll to top"
