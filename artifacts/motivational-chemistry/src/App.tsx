@@ -13,6 +13,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 import { InstagramButton } from "@/components/InstagramButton";
+import { CallButton } from "@/components/CallButton";
 import { ScrollToTop } from "@/components/ScrollToTop";
 
 const queryClient = new QueryClient();
@@ -42,6 +43,7 @@ function App() {
             <Footer />
             <WhatsAppButton />
             <InstagramButton />
+            <CallButton />
             <ScrollToTop />
           </div>
         </WouterRouter>
